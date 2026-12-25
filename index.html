@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#0b0d0c">
+<title>TrackSeo — Project Showcase</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0d0c;--panel:#121614;--panel2:#171d19;--line:#28332c;--text:#f1f5ef;--muted:#9aa79d;--lime:#c7ff38;--cyan:#38bdf8;--red:#ff6464;--amber:#f6b94b;--mono:"DM Mono",monospace;--sans:"Manrope",sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.6}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 44px));margin:auto}.mono{font-family:var(--mono);letter-spacing:.04em}.eyebrow{font:12px var(--mono);color:var(--lime);letter-spacing:.16em;text-transform:uppercase}.top{position:sticky;top:0;z-index:10;background:#0b0d0ceF;backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:70px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:11px;align-items:center;font-weight:800;letter-spacing:-.04em;font-size:19px}.brandmark{width:29px;height:29px;border:1px solid var(--lime);display:grid;place-items:center;color:var(--lime);font:14px var(--mono);transform:rotate(-5deg)}.links{display:flex;gap:25px;color:var(--muted);font-size:12px}.links a:hover{color:var(--lime)}.navcta,.btn{border:1px solid var(--lime);padding:10px 15px;color:var(--lime);font:11px var(--mono);text-transform:uppercase;letter-spacing:.08em;transition:.2s}.navcta:hover,.btn:hover{background:var(--lime);color:#101510}.hero{padding:105px 0 76px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:560px;height:560px;border:1px solid #c7ff381a;border-radius:50%;right:-120px;top:-180px;box-shadow:0 0 0 50px #c7ff3807,0 0 0 110px #c7ff3805;pointer-events:none}.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:55px;align-items:center}.hero h1{font-size:clamp(48px,7vw,82px);line-height:.98;letter-spacing:-.075em;margin:20px 0 24px;max-width:720px}.hero h1 span{color:var(--lime)}.lead{max-width:620px;color:#b5c0b7;font-size:16px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:32px}.btn.secondary{border-color:var(--line);color:var(--text)}.micro{margin-top:25px;color:#78867c;font:11px var(--mono)}.terminal{background:#0e120f;border:1px solid #344237;box-shadow:18px 18px 0 #c7ff3810;position:relative}.termhead{height:42px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 15px;color:var(--muted);font:10px var(--mono)}.dots{display:flex;gap:5px}.dots i{width:6px;height:6px;border-radius:50%;background:#59665c}.dots i:first-child{background:var(--lime)}.termbody{padding:20px;font:11px/2 var(--mono);color:#b7c3b9}.prompt{color:var(--lime)}.good{color:var(--lime)}.warn{color:var(--amber)}.bad{color:var(--red)}.metricline{display:flex;justify-content:space-between;border-top:1px solid #263129;margin-top:12px;padding-top:12px;color:#8d9a90}.metricline b{color:var(--text);font-weight:500}.section{padding:82px 0;border-top:1px solid var(--line)}.section-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:34px}.section h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.06em;line-height:1.08;margin:10px 0 0}.section-intro{max-width:460px;color:var(--muted);font-size:13px}.grid{display:grid;gap:14px}.grid.two{grid-template-columns:repeat(2,1fr)}.grid.three{grid-template-columns:repeat(3,1fr)}.grid.four{grid-template-columns:repeat(4,1fr)}.card{background:var(--panel);border:1px solid var(--line);padding:23px;position:relative;min-width:0}.card:hover{border-color:#60734e}.card .num{font:11px var(--mono);color:var(--lime)}.card h3{font-size:17px;letter-spacing:-.03em;margin:15px 0 8px}.card p{font-size:12px;color:var(--muted);margin:0}.icon{width:36px;height:36px;border:1px solid #526144;color:var(--lime);display:grid;place-items:center;font:16px var(--mono);margin-bottom:16px}.tag{display:inline-block;border:1px solid var(--line);padding:4px 7px;color:#aab6ac;font:9px var(--mono);margin:14px 5px 0 0}.pipeline{display:grid;grid-template-columns:repeat(5,1fr);gap:10px;align-items:stretch}.step{background:var(--panel);border:1px solid var(--line);padding:18px 14px;position:relative}.step:not(:last-child):after{content:"›";position:absolute;right:-10px;top:43%;z-index:2;color:var(--lime);font:22px var(--mono);background:var(--bg);line-height:1}.step b{display:block;font-size:13px;margin:10px 0 5px}.step small{font-size:10px;color:var(--muted)}.step .n{font:10px var(--mono);color:var(--lime)}.architecture{background:#0e120f;border:1px solid var(--line);padding:25px}.arch-row{display:grid;grid-template-columns:1fr 36px 1fr 36px 1fr;align-items:center;gap:8px}.archbox{border:1px solid #3a493e;background:#141a16;padding:18px;text-align:center}.archbox strong{display:block;font-size:13px}.archbox small{color:var(--muted);font:10px var(--mono)}.arrow{text-align:center;color:var(--lime);font:22px var(--mono)}.arch-down{text-align:center;color:var(--lime);padding:12px;font:18px var(--mono)}.arch-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.arch-bottom .archbox{border-color:#354238}.feature-list{display:grid;gap:0}.feature{display:grid;grid-template-columns:55px 1fr;gap:15px;padding:20px 0;border-bottom:1px solid var(--line)}.feature:last-child{border:0}.feature .index{font:12px var(--mono);color:var(--lime);padding-top:4px}.feature h3{margin:0 0 5px;font-size:15px}.feature p{margin:0;color:var(--muted);font-size:12px}.stack{display:flex;flex-wrap:wrap;gap:9px}.stack span{padding:10px 13px;background:var(--panel);border:1px solid var(--line);font:11px var(--mono);color:#c4d0c6}.stack span em{font-style:normal;color:var(--lime)}.callout{border-left:2px solid var(--lime);background:#141a14;padding:18px 20px;color:#b8c5b9;font-size:12px;margin-top:22px}.limitations{display:grid;grid-template-columns:1fr 1fr;gap:14px}.limit{border:1px solid var(--line);padding:20px;background:#111512}.limit h3{font-size:13px;margin:0 0 7px}.limit p{font-size:11px;color:var(--muted);margin:0}.footer{padding:35px 0;border-top:1px solid var(--line);color:var(--muted);font:10px var(--mono);display:flex;justify-content:space-between;gap:20px}.footer a{color:var(--lime)}.pill{color:var(--lime);border:1px solid #526144;padding:5px 8px;font:9px var(--mono)}@media(max-width:850px){.hero-grid{grid-template-columns:1fr}.hero{padding-top:75px}.terminal{max-width:600px}.grid.four{grid-template-columns:repeat(2,1fr)}.pipeline{grid-template-columns:repeat(2,1fr)}.step:after{display:none}.links{display:none}.arch-row{grid-template-columns:1fr}.arrow{transform:rotate(90deg)}.arch-bottom{grid-template-columns:1fr}.section-head{display:block}.section-intro{margin-top:15px}}@media(max-width:560px){.wrap{width:min(100% - 28px,1160px)}.grid.two,.grid.three,.grid.four,.limitations{grid-template-columns:1fr}.hero h1{font-size:51px}.section{padding:60px 0}.pipeline{grid-template-columns:1fr}.footer{display:block}.footer span{display:block;margin-top:10px}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap nav">
+<a class="brand" href="#top"><span class="brandmark">T</span>TrackSeo</a>
+<nav class="links"><a href="#overview">Overview</a><a href="#capabilities">Capabilities</a><a href="#workflow">Workflow</a><a href="#architecture">Architecture</a><a href="#stack">Tech stack</a></nav>
+<a class="navcta" href="https://github.com/anishrana-glitch/TrackSeo" target="_blank" rel="noreferrer">View repository ↗</a>
+</div></header>
+<main id="top">
+<section class="hero"><div class="wrap hero-grid">
+<div><div class="eyebrow">Technical SEO intelligence platform</div>
+<h1>Understand your site.<br><span>Improve with evidence.</span></h1>
+<p class="lead">TrackSeo brings technical SEO auditing, bounded website crawling, synthetic performance modelling, AI-assisted remediation and experiment-based validation into one developer-focused workspace.</p>
+<div class="actions"><a class="btn" href="https://github.com/anishrana-glitch/TrackSeo" target="_blank" rel="noreferrer">Explore source code ↗</a><a class="btn secondary" href="#workflow">Explore the system ↓</a></div>
+<div class="micro">REACT 19 · TYPESCRIPT · EXPRESS 5 · GEMINI AI</div></div>
+<div class="terminal"><div class="termhead"><span>TRACKSEO / AUDIT CONSOLE</span><span class="dots"><i></i><i></i><i></i></span></div>
+<div class="termbody">
+<div><span class="prompt">$</span> trackseo audit https://example.com</div>
+<div class="good">✓ URL validated · public destination</div>
+<div class="good">✓ HTML fetched · stream limit enforced</div>
+<div class="good">✓ Technical signals extracted</div>
+<div class="warn">! Canonical tag missing</div>
+<div class="warn">! Meta description needs attention</div>
+<div class="metricline"><span>HEALTH SCORE</span><b>88 / 100</b></div>
+<div class="metricline"><span>PERFORMANCE MODEL</span><b class="good">SYNTHETIC</b></div>
+<div class="metricline"><span>AI REMEDIATION</span><b>AVAILABLE*</b></div>
+<div style="margin-top:12px;color:#657369;font-size:9px">*Requires Gemini API configuration. Illustrative console preview.</div>
+</div></div>
+</div></section>
+<section class="section" id="overview"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">01 / The concept</div><h2>From isolated checks<br>to an improvement loop.</h2></div><p class="section-intro">Traditional audit output can tell a team that something is wrong. TrackSeo is designed to connect the diagnosis to practical fixes—and then compare the result against a captured baseline.</p></div>
+<div class="grid three">
+<div class="card"><div class="num">01 — DIAGNOSE</div><h3>Find technical signals</h3><p>Inspect page metadata, headings, canonical URLs, robots directives, images, social tags, structured data and discoverability files.</p></div>
+<div class="card"><div class="num">02 — REMEDIATE</div><h3>Turn findings into action</h3><p>Use Gemini-generated, prioritized recommendations with implementation steps and code snippets linked to audit findings.</p></div>
+<div class="card"><div class="num">03 — VALIDATE</div><h3>Measure the change</h3><p>Capture baseline and variant snapshots, calculate metric deltas and record a WIN, LOSS or NEUTRAL experiment verdict.</p></div>
+</div></div></section>
+<section class="section" id="capabilities"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">02 / Core capabilities</div><h2>One workspace.<br>Multiple SEO workflows.</h2></div><p class="section-intro">The feature set spans deterministic extraction, defensive network handling, crawl orchestration, AI assistance, persistence and reporting.</p></div>
+<div class="grid three">
+<div class="card"><div class="icon">⌕</div><h3>Technical SEO audit</h3><p>Checks title and description quality, canonical tags, heading hierarchy, image alt text, robots directives, Open Graph, Twitter Cards, viewport, charset and JSON-LD schema.</p><span class="tag">CHEERIO</span><span class="tag">RULE-BASED</span></div>
+<div class="card"><div class="icon">◷</div><h3>Performance modelling</h3><p>Estimates FCP and LCP from document characteristics, evaluates missing image dimensions as CLS risk signals and calculates a synthetic performance score.</p><span class="tag">ESTIMATED METRICS</span></div>
+<div class="card"><div class="icon">⌘</div><h3>SSRF-aware URL fetching</h3><p>Resolves hostnames before fetching, rejects private and reserved IP ranges, validates redirects and applies bounded response handling.</p><span class="tag">DNS VALIDATION</span><span class="tag">IPADDR.JS</span></div>
+<div class="card"><div class="icon">✳</div><h3>Gemini AI remediation</h3><p>Generates an executive diagnosis, priority-ranked recommendations, impact and effort indicators, engineering checklists and suggested metadata/code.</p><span class="tag">GEMINI 2.5 FLASH</span></div>
+<div class="card"><div class="icon">↳</div><h3>Bounded site crawler</h3><p>Explores same-domain links using breadth-first search with page, depth and timeout bounds, progress tracking and graceful cancellation.</p><span class="tag">BFS</span><span class="tag">OPTIONAL BROWSERBASE</span></div>
+<div class="card"><div class="icon">▤</div><h3>History & exports</h3><p>Stores audit and experiment records, supports history search and pagination, and exports reports as JSON, CSV or print-ready HTML.</p><span class="tag">MONGODB / MEMORY</span></div>
+<div class="card"><div class="icon">⇄</div><h3>SEO experiments lab</h3><p>Creates a hypothesis, captures a baseline, records a variant and compares health score, warning count, FCP and other snapshot fields.</p><span class="tag">BASELINE → VARIANT</span></div>
+<div class="card"><div class="icon">⚙</div><h3>Diagnostics & settings</h3><p>Surfaces backend and integration status, database diagnostics, crawl defaults, audit thresholds, branding preferences and local storage controls.</p><span class="tag">SYSTEM WORKSPACE</span></div>
+<div class="card"><div class="icon">▣</div><h3>Responsive brutalist UI</h3><p>Dark ink surfaces, electric-lime accents, Space Grotesk and IBM Plex Mono typography, plus collapsible navigation and mobile drawer behaviour.</p><span class="tag">REACT UI</span></div>
+</div></div></section>
+<section class="section" id="workflow"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">03 / Audit pipeline</div><h2>How a site audit moves<br>through TrackSeo.</h2></div><p class="section-intro">A request passes through URL safety checks before the HTML is fetched and parsed. Findings are scored, persisted where possible and returned to the frontend for inspection.</p></div>
+<div class="pipeline">
+<div class="step"><span class="n">STEP 01</span><b>Submit URL</b><small>User enters an HTTP/HTTPS target.</small></div>
+<div class="step"><span class="n">STEP 02</span><b>Validate destination</b><small>DNS resolution and public-IP checks.</small></div>
+<div class="step"><span class="n">STEP 03</span><b>Fetch & parse</b><small>Bounded HTML stream, then Cheerio extraction.</small></div>
+<div class="step"><span class="n">STEP 04</span><b>Evaluate signals</b><small>SEO rules and synthetic performance model.</small></div>
+<div class="step"><span class="n">STEP 05</span><b>Save & present</b><small>MongoDB or memory fallback; render report.</small></div>
+</div>
+<div class="callout"><strong style="color:var(--lime)">Optional next step:</strong> request Gemini recommendations for the saved audit to receive prioritized fixes and developer-oriented snippets. AI output is an assistance layer, not an automatic deployment.</div>
+</div></section>
+<section class="section" id="architecture"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">04 / System architecture</div><h2>Decoupled frontend<br>and backend services.</h2></div><p class="section-intro">The repository is organised as separate frontend and backend applications communicating through a typed REST client and JSON API.</p></div>
+<div class="architecture">
+<div class="arch-row">
+<div class="archbox"><strong>Frontend workspace</strong><small>React 19 · Vite · TypeScript</small></div><div class="arrow">→</div>
+<div class="archbox"><strong>REST API layer</strong><small>Express 5 · TypeScript ESM</small></div><div class="arrow">→</div>
+<div class="archbox"><strong>Domain services</strong><small>Audit · Crawl · AI · Experiments · Export</small></div>
+</div><div class="arch-down">↓</div>
+<div class="arch-bottom">
+<div class="archbox"><strong>External targets & integrations</strong><small>Public websites · Gemini API · Browserbase</small></div>
+<div class="archbox"><strong>Persistence layer</strong><small>MongoDB Atlas primary · In-memory FIFO fallback</small></div>
+<div class="archbox"><strong>Security & diagnostics</strong><small>DNS/IP validation · health endpoints · bounded fetch</small></div>
+</div>
+</div>
+<div class="grid two" style="margin-top:14px">
+<div class="card"><div class="num">FRONTEND</div><h3>Workspace views</h3><p>Command Center and audit results, AI recommendations panel, audit history, crawl explorer, experiments workspace, backend status and settings.</p></div>
+<div class="card"><div class="num">BACKEND</div><h3>Service boundaries</h3><p>Dedicated route and service modules for audit execution, crawler jobs, Gemini integration, experiment calculations, report exports and audit history.</p></div>
+</div>
+</div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">05 / Crawl & experiment logic</div><h2>Bounded exploration.<br>Evidence-based iteration.</h2></div><p class="section-intro">Two workflows extend the single-page audit: understanding a site's internal structure and testing whether a proposed technical change improved the captured metrics.</p></div>
+<div class="grid two">
+<div class="card"><div class="num">CRAWL EXPLORER / BFS</div><h3>Controlled discovery</h3><p>Start at a root URL, maintain a FIFO queue, normalize and filter internal links, track visited pages and depth, then stop when the configured bounds are reached or the user cancels.</p><div style="margin-top:20px;display:flex;gap:7px;flex-wrap:wrap"><span class="pill">MAX PAGES: DEFAULT 20</span><span class="pill">DEPTH: DEFAULT 2</span><span class="pill">CANCELABLE</span></div></div>
+<div class="card"><div class="num">EXPERIMENTS / SNAPSHOT COMPARISON</div><h3>Test the hypothesis</h3><p>Capture baseline values, implement the proposed site change, record a variant snapshot and calculate differences in health score, warnings and estimated FCP.</p><div style="margin-top:20px;display:flex;gap:7px;flex-wrap:wrap"><span class="pill">WIN</span><span class="pill">LOSS</span><span class="pill">NEUTRAL</span></div></div>
+</div>
+</div></section>
+<section class="section" id="stack"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">06 / Technology</div><h2>Built with a modern<br>TypeScript stack.</h2></div><p class="section-intro">Technology names and roles below follow the repository documentation.</p></div>
+<div class="grid two">
+<div><h3 style="font-size:14px;margin:0 0 15px">Frontend</h3><div class="stack"><span><em>◆</em> React 19</span><span>TypeScript</span><span>Vite</span><span>Lucide React</span></div><h3 style="font-size:14px;margin:28px 0 15px">Backend</h3><div class="stack"><span><em>◆</em> Node.js</span><span>Express 5</span><span>TypeScript ESM</span><span>Cheerio</span><span>Mongoose</span></div></div>
+<div><h3 style="font-size:14px;margin:0 0 15px">Data, AI & integrations</h3><div class="stack"><span><em>◆</em> MongoDB Atlas</span><span>In-memory FIFO</span><span>Google Gemini 2.5 Flash</span><span>Browserbase SDK</span></div><h3 style="font-size:14px;margin:28px 0 15px">Security & tooling</h3><div class="stack"><span><em>◆</em> ipaddr.js</span><span>node:dns/promises</span><span>dotenv</span><span>ESLint</span></div></div>
+</div>
+</div></section>
+<section class="section"><div class="wrap">
+<div class="section-head"><div><div class="eyebrow">07 / Engineering notes</div><h2>Designed with boundaries<br>and trade-offs in mind.</h2></div><p class="section-intro">A useful project showcase should make the scope clear—including what the current implementation does not claim to measure.</p></div>
+<div class="limitations">
+<div class="limit"><h3>Static HTML audit scope</h3><p>The default audit parses server-rendered HTML. JavaScript-heavy SPAs may require the optional Browserbase rendering path to inspect hydrated content.</p></div>
+<div class="limit"><h3>Synthetic performance estimates</h3><p>FCP/LCP values are model-based estimates from document characteristics; they are not field measurements from real users or a substitute for CrUX/RUM data.</p></div>
+<div class="limit"><h3>Optional integrations</h3><p>MongoDB Atlas, Gemini and Browserbase credentials are optional in the documented setup. Missing services have fallback or unavailable states depending on the feature.</p></div>
+<div class="limit"><h3>Experiment verdicts</h3><p>WIN/LOSS/NEUTRAL labels are determined by the documented snapshot-delta rules. They are not a controlled statistical significance test or proof of ranking impact.</p></div>
+</div>
+<div class="callout">The README documents a 13-step backend smoke-test suite covering health, audits, exports, crawling and experiments. Treat the stated test result as repository documentation, not as an independently rerun test in this showcase.</div>
+</div></section>
+</main>
+<footer class="wrap footer"><div>TRACKSEO · TECHNICAL SEO INTELLIGENCE</div><span>PROJECT DOCUMENTATION & SOURCE: <a href="https://github.com/anishrana-glitch/TrackSeo" target="_blank" rel="noreferrer">GITHUB ↗</a></span></footer>
+</body></html>
